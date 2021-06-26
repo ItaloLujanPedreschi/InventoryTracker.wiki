@@ -48,7 +48,7 @@
 |id|integer|not null, primary key|
 |item_id|integer|not null, indexed, foreign key|
 |serial_number|string|
-|notes|string|
+|notes|text|
 |created_at|date|not null|
 |updated_at|date|not null|
  * item_id references items
